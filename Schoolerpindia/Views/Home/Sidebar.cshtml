@@ -1,0 +1,456 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SchoolERP</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <style>
+
+        /* Full height */
+                html, body {
+                        height: 80%;
+                        margin: 0;
+                        padding: 0;
+                        width:80%;
+
+        }
+
+
+        /* Flex container */
+                .wrapper {
+                        display: flex;
+                        height: 100vh;
+
+        }
+
+
+        /* Fixed Sidebar */
+                .sidebar {
+                        width: 250px; /* Fixed width */
+                        background-color: #343a40;
+                        color: white;
+                        padding: 20px;
+                        height: 100vh;
+                        position: fixed;
+                        left: 0;
+                        top: 0;
+                        overflow-y: auto;
+
+        }
+
+
+        /* Main Content (Pushes beside sidebar) */
+                .main-content {
+                        flex-grow: 1;
+                        margin-left: 250px; /* Adjust for sidebar width */
+                        padding: 20px;
+                        height: 100vh;
+                        background-color: #f8f9fa;
+
+        }
+
+                html, body {
+                        height: 100%;
+                        margin: 0;
+                        padding: 0;
+
+        }
+
+
+        /* Flex container */
+                .wrapper {
+                        display: flex;
+                        height: 100vh;
+
+        }
+
+
+        /* Sidebar */
+                .sidebar {
+                        width: 250px;
+                        background-color: #343a40;
+                        color: white;
+                        padding: 20px;
+                        height: 100vh;
+                        position: fixed;
+                        left: 0;
+                        top: 0;
+                        overflow-y: auto;
+
+        }
+
+
+        /* Main Content */
+                .main-content {
+                        flex-grow: 1;
+                        margin-left: 250px;
+                        padding: 20px;
+                        height: 100vh;
+                        background-color: #f8f9fa;
+
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <a class="navbar-brand" href="#">
+                <img src="https://schoolerpindia.com/images/logo.png" alt="Logo" class="img-fluid d-block mx-auto" style="width: 200px; height: auto;">
+            </a><br />
+            <ul class="nav flex-column">
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white" onclick="loadContent('dashboard')">
+                        <span class="pcoded-micon"><i class="fas fa-desktop"></i></span>
+                        <span class="pcoded-mtext">Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white" onclick="loadContent('fees')">
+                        <span class="pcoded-micon"><i class="fas fa-money-bill-wave"></i></span>
+                        <span class="pcoded-mtext">Fees Reports</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white" onclick="loadContent('Calendar')">
+                        <span class="pcoded-micon"><i class="fas fa-calendar-alt"></i></span>
+                        <span class="pcoded-mtext">Calendar</span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white" onclick="loadContent('attendence')">
+                        <span class="pcoded-micon"><i class="fas fa-calendar-check"></i></span>
+                        <span class="pcoded-mtext">Attendances</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white" onclick="loadContent('apply_leave')">
+                        <span class="pcoded-micon"><i class="far fa-edit"></i></span>
+                        <span class="pcoded-mtext">Apply Leaves</span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white">
+                        <span class="pcoded-micon"><i class="fas fa-book"></i></span>
+                        <span class="pcoded-mtext">Syllabus</span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white">
+                        <span class="pcoded-micon"><i class="fas fa-book-open"></i></span>
+                        <span class="pcoded-mtext">Homework</span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white">
+                        <span class="pcoded-micon"><i class="fas fa-book"></i></span>
+                        <span class="pcoded-mtext">Academic Notes</span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white">
+                        <span class="pcoded-micon"><i class="fas fa-video"></i></span>
+                        <span class="pcoded-mtext">Live Classes</span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white">
+                        <span class="pcoded-micon"><i class="fas fa-images"></i></span>
+                        <span class="pcoded-mtext">Gallery</span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white" onclick="loadContent('student_profile')">
+                        <span class="pcoded-micon"><i class="fas fa-id-card"></i></span>
+                        <span class="pcoded-mtext">My Profile</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content" id="content">
+            <h2>Welcome to SchoolERP Dashboard</h2>
+            <p>Select an option from the sidebar to view content.</p>
+        </div>
+    </div>
+
+    <script>
+        function loadContent(page) {
+            let contentDiv = document.getElementById("content");
+
+            if (page === "dashboard") {
+                contentDiv.innerHTML = `
+                            <h2>Dashboard</h2>
+                            <p>Dashboard content will be displayed here.</p>
+                        `;
+            }
+
+            else if (page === "attendence") {
+                contentDiv.innerHTML = `
+                            <h2 class="mb-4">Attendence Form</h2>
+                            <div class="card p-4">
+                                <label>Start Date:</label>
+                                <input type="date" id="startDate" class="form-control mb-3">
+                                <label>End Date:</label>
+                                <input type="date" id="endDate" class="form-control mb-3">
+                                <button class="btn btn-primary" onclick="calculateAttendence()">Submit</button>
+                            </div>
+
+                            <div id="result" class="mt-4 d-none">
+                                <h4>Attendence Summary</h4>
+                                <p><strong>Total Days:</strong> <span id="totalDays"></span></p>
+                                <p><strong>Days Present:</strong> <span id="daysPresent"></span></p>
+                                <p><strong>Days Absent:</strong> <span id="daysAbsent"></span></p>
+                            </div>
+                        `;
+            }
+
+            else if (page === "student_profile") {
+                contentDiv.innerHTML = `
+                            <h2 class="mb-4">Student Profile</h2>
+                            <div class="card p-4 shadow-sm">
+                                <div class="card-header bg-primary text-white">
+                                    <h4>Student Profile</h4>
+                                </div>
+                                <div class="card-body">
+                                    <p><strong>Scholar No:</strong> 378</p>
+                                    <p><strong>House:</strong> NA</p>
+                                    <p><strong>Date of Admission:</strong> 05-07-2014</p>
+                                    <p><strong>Father's Name:</strong> Surendra Singh</p>
+                                    <p><strong>Mother's Name:</strong> Vandna</p>
+                                    <p><strong>Father's Mobile No:</strong> 9753566541</p>
+                                    <p><strong>Mother's Mobile No:</strong> N/A</p>
+                                    <p><strong>Email:</strong> N/A</p>
+                                    <p><strong>Address:</strong> Berkhedi</p>
+                                     <!-- Sign Out Button Inside Profile -->
+                            <button class="btn btn-danger mt-3" onclick="signOut()">Sign Out</button>
+                                </div>
+                            </div>
+                        `;
+            }
+
+
+            else if (page === "Calendar") {
+                contentDiv.innerHTML = `
+                        <h2>Select Month to View Public Holidays</h2>
+
+                        <select id="monthSelect" class="form-select w-50 mt-3" onchange="showHolidays()">
+                            <option value="">-- Select Month --</option>
+                            <option value="1">January</option>
+                            <option value="2">February</option>
+                            <option value="3">March</option>
+                            <option value="4">April</option>
+                            <option value="5">May</option>
+                            <option value="6">June</option>
+                            <option value="7">July</option>
+                            <option value="8">August</option>
+                            <option value="9">September</option>
+                            <option value="10">October</option>
+                            <option value="11">November</option>
+                            <option value="12">December</option>
+                        </select>
+
+                        <div id="holidayList" class="mt-4"></div>
+                    `;
+            }
+
+            else if (page === "fees") {
+                contentDiv.innerHTML = `
+                            <h2>Fees Report</h2>
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between">
+                                        <h4>Fees:</h4>
+                                        <button class="btn btn-primary">DUE FEE</button>
+                                        <button class="btn btn-secondary">PAID FEES</button>
+                                    </div>
+                                    <table class="table table-bordered mt-3">
+                                        <thead class="bg-primary text-white">
+                                            <tr>
+                                                <th>Fee Name</th>
+                                                <th>Amount</th>
+                                                <th>Paid Amount</th>
+                                                <th>Balance</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="bg-success text-white">
+                                                <td>Tuition Fee</td>
+                                                <td>7200</td>
+                                                <td><input type="number" class="form-control paidAmount" data-fee="7200" oninput="calculateBalance(this)"></td>
+                                                <td class="balanceAmount">7200</td>
+                                            </tr>
+                                            <tr class="bg-success text-white">
+                                                <td>I Card Fee</td>
+                                                <td>60</td>
+                                                <td><input type="number" class="form-control paidAmount" data-fee="60" oninput="calculateBalance(this)"></td>
+                                                <td class="balanceAmount">60</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                    <hr>
+                                    <p><b>Total Balance Amount:</b> <span id="totalBalance">7260</span></p>
+                                </div>
+                            </div>
+                        `;
+            }
+
+            else if (page === "apply_leave") {
+                contentDiv.innerHTML = `
+                            <h2>Apply Leave</h2>
+                            <div class="card">
+                                <div class="card-body">
+                                    <label>Start Date</label>
+                                    <input type="date" class="form-control" id="startDate">
+                                    <label>End Date</label>
+                                    <input type="date" class="form-control" id="endDate">
+                                    <label>Reason</label>
+                                    <input type="text" class="form-control" id="reason">
+                                    <button class="btn btn-primary mt-3" onclick="submitLeave()">Submit</button>
+                                    <div id="leaveMessage" class="alert alert-success mt-3 d-none" role="alert">
+                                        Your leave approval is pending. It will be approved by your Tutor.
+                                    </div>
+                                </div>
+                            </div>
+                        `;
+            }
+        }
+
+        function submitLeave() {
+            let startDate = document.getElementById("startDate");
+            let endDate = document.getElementById("endDate");
+            let reason = document.getElementById("reason");
+            let messageDiv = document.getElementById("leaveMessage");
+
+            if (startDate.value && endDate.value && reason.value) {
+                messageDiv.classList.remove("d-none");
+                messageDiv.innerHTML = "Your Leave approval is pending, It will be approved by your Tutor.";
+
+                // Clear input fields after submission
+                startDate.value = "";
+                endDate.value = "";
+                reason.value = "";
+            } else {
+                alert("Please fill all fields before submitting.");
+            }
+        }
+
+        function calculateBalance(input) {
+            let feeAmount = parseFloat(input.getAttribute("data-fee"));  // Get original fee
+            let paidAmount = parseFloat(input.value) || 0;  // Get entered paid amount, default to 0
+            let balanceCell = input.parentElement.nextElementSibling;  // Get the balance column
+            let balanceAmount = feeAmount - paidAmount; // Calculate remaining balance
+
+            if (balanceAmount < 0) {
+                alert("Paid amount cannot be more than the total fee!");
+                input.value = feeAmount; // Reset to max amount
+                balanceAmount = 0;
+            }
+
+            balanceCell.innerText = balanceAmount;  // Update balance column
+
+            updateTotalBalance();  // Update total balance amount
+        }
+
+        function updateTotalBalance() {
+            let balances = document.querySelectorAll(".balanceAmount");
+            let totalBalance = 0;
+
+            balances.forEach(balance => {
+                totalBalance += parseFloat(balance.innerText);
+            });
+
+            document.getElementById("totalBalance").innerText = totalBalance;  // Update total balance display
+        }
+
+        function calculateAttendence() {
+            let startDate = document.getElementById("startDate").value;
+            let endDate = document.getElementById("endDate").value;
+
+            if (!startDate || !endDate) {
+                alert("Please select both start and end dates.");
+                return;
+            }
+
+            let start = new Date(startDate);
+            let end = new Date(endDate);
+            let totalDays = Math.floor((end - start) / (1000 * 60 * 60 * 24)) + 1;
+
+            if (totalDays < 0) {
+                alert("End date should be after start date.");
+                return;
+            }
+
+            // Assuming some random presence/absence logic
+            let presentDays = Math.floor(totalDays * 0.75);  // 75% present
+            let absentDays = totalDays - presentDays;
+
+            document.getElementById("totalDays").innerText = totalDays;
+            document.getElementById("daysPresent").innerText = presentDays;
+            document.getElementById("daysAbsent").innerText = absentDays;
+
+            document.getElementById("result").classList.remove("d-none"); // Show result
+        }
+        const holidays = {
+            1: ["Jan 1 - New Year's Day", "Jan 26 - Republic Day"],
+            2: ["Feb 14 - Valentine's Day"],
+            3: ["Mar 8 - International Women's Day", "Mar 29 - Holi"],
+            4: ["Apr 14 - Ambedkar Jayanti", "Apr 17 - Good Friday"],
+            5: ["May 1 - Labour Day", "May 9 - Mother's Day"],
+            6: ["Jun 21 - International Yoga Day"],
+            7: ["Jul 20 - Eid-al-Adha"],
+            8: ["Aug 15 - Independence Day", "Aug 22 - Raksha Bandhan"],
+            9: ["Sep 5 - Teacher's Day", "Sep 19 - Ganesh Chaturthi"],
+            10: ["Oct 2 - Gandhi Jayanti", "Oct 25 - Dussehra"],
+            11: ["Nov 4 - Diwali", "Nov 14 - Children's Day"],
+            12: ["Dec 25 - Christmas"]
+        };
+
+        function showHolidays() {
+            let selectedMonth = document.getElementById("monthSelect").value;
+            let holidayListDiv = document.getElementById("holidayList");
+
+            if (selectedMonth && holidays[selectedMonth]) {
+                let holidayHTML = `<h4>Public Holidays:</h4><ul class="list-group">`;
+                holidays[selectedMonth].forEach(holiday => {
+                    holidayHTML += `<li class="list-group-item">${holiday}</li>`;
+                });
+                holidayHTML += `</ul>`;
+                holidayListDiv.innerHTML = holidayHTML;
+            } else {
+                holidayListDiv.innerHTML = `<p class="text-danger">No holidays found for this month.</p>`;
+            }
+        }
+        function signOut() {
+            // Perform session cleanup if needed
+            alert("Signing out...");
+
+            // Redirect to home/login page (modify if needed)
+            window.location.href = "index.html"; // Change this to your actual login page
+        }
+
+
+    </script>
+
+
+</body>
+</html>

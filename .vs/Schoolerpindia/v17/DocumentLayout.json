@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\views\\home\\sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\views\\home\\sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\schoolerpindia.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\schoolerpindia.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|d:\\towseef\\schoolerpindia\\schoolerpindia\\schoolerpindia\\views\\shared\\image_view.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A826CDDE-3C71-4CC4-AFBB-C8A4B0FD4F67}|schoolerpindia\\schoolerpindia.csproj|solutionrelative:schoolerpindia\\views\\shared\\image_view.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "schoolerpindia",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\schoolerpindia\\schoolerpindia.csproj",
+              "RelativeDocumentMoniker": "schoolerpindia\\schoolerpindia.csproj",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\schoolerpindia\\schoolerpindia.csproj",
+              "RelativeToolTip": "schoolerpindia\\schoolerpindia.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-17T06:02:24.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AgIAAHUCAAAAAAAAAAAMwHcCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-17T05:39:53.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "bootstrap-grid.min.css.map",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+              "RelativeDocumentMoniker": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+              "RelativeToolTip": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAiXQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-03-17T05:39:45.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "bootstrap-grid.css",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeDocumentMoniker": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeToolTip": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-17T05:37:15.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "bootstrap-reboot.css",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeDocumentMoniker": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeToolTip": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAAAMEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-17T05:36:17.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sidebar.cshtml",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Views\\Home\\Sidebar.cshtml",
+              "RelativeDocumentMoniker": "Schoolerpindia\\Views\\Home\\Sidebar.cshtml",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Views\\Home\\Sidebar.cshtml",
+              "RelativeToolTip": "Schoolerpindia\\Views\\Home\\Sidebar.cshtml",
+              "ViewState": "AgIAAFoBAAAAAAAAAAAkwMcBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-13T07:27:12.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Schoolerpindia\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Schoolerpindia\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAPMCAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-06T06:45:40.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Schoolerpindia\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Schoolerpindia\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-06T06:53:03.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "bootstrap-utilities.css",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeDocumentMoniker": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeToolTip": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ViewState": "AgIAABULAAAAAAAAAAAEwCULAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-17T05:36:18.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "bootstrap-grid.css.map",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+              "RelativeDocumentMoniker": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+              "RelativeToolTip": "Schoolerpindia\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAADQiAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-03-17T05:37:48.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "image_view.cshtml",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Views\\Shared\\image_view.cshtml",
+              "RelativeDocumentMoniker": "Schoolerpindia\\Views\\Shared\\image_view.cshtml",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Views\\Shared\\image_view.cshtml",
+              "RelativeToolTip": "Schoolerpindia\\Views\\Shared\\image_view.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-07T11:36:26.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Schoolerpindia\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Schoolerpindia\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-06T09:56:53.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Schoolerpindia\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Towseef\\Schoolerpindia\\Schoolerpindia\\Schoolerpindia\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Schoolerpindia\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-13T07:34:05.693Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

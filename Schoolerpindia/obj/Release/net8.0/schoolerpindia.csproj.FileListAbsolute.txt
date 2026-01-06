@@ -1,0 +1,14 @@
+C:\Users\ToqSoft\source\repos\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ToqSoft\source\repos\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.AssemblyInfoInputs.cache
+C:\Users\ToqSoft\source\repos\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.AssemblyInfo.cs
+C:\Users\ToqSoft\source\repos\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.csproj.CoreCompileInputs.cache
+C:\Users\ToqSoft\source\repos\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ToqSoft\source\repos\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.RazorAssemblyInfo.cache
+C:\Users\ToqSoft\source\repos\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.RazorAssemblyInfo.cs
+D:\Towseef\Schoolerpindia\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.GeneratedMSBuildEditorConfig.editorconfig
+D:\Towseef\Schoolerpindia\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.AssemblyInfoInputs.cache
+D:\Towseef\Schoolerpindia\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.AssemblyInfo.cs
+D:\Towseef\Schoolerpindia\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.csproj.CoreCompileInputs.cache
+D:\Towseef\Schoolerpindia\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.MvcApplicationPartsAssemblyInfo.cache
+D:\Towseef\Schoolerpindia\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.RazorAssemblyInfo.cache
+D:\Towseef\Schoolerpindia\Schoolerpindia\schoolerpindia\obj\Release\net8.0\schoolerpindia.RazorAssemblyInfo.cs
